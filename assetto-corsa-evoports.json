@@ -1,7 +1,7 @@
 [
     {
         "Protocol": "TCP",
-        "Port": "8775",
+        "Port": "8773",
         "Name": "Server Manager Port",
         "Description": "Port used for server manager",
         "Ref": "ManagerPort"
